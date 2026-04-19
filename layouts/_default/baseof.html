@@ -8,17 +8,12 @@
     <link rel="stylesheet" href="{{ $style.Permalink }}">
 </head>
 <body>
-    <div class="sakura-fall" style="left: 10%; animation-delay: 0s;">🌸</div>
-    <div class="sakura-fall" style="left: 30%; animation-delay: 2s;">🌸</div>
-    <div class="sakura-fall" style="left: 50%; animation-delay: 4s;">🩷</div>
-    <div class="sakura-fall" style="left: 80%; animation-delay: 1s;">🌸</div>
-    <div class="sakura-fall" style="left: 90%; animation-delay: 1s;">🩷</div>
-    <div class="sakura-fall" style="left: 20%; animation-delay: 3s;">🩷</div>
-    <div class="container">
+
+    <div class="blog-wrapper">
         {{ block "main" . }}{{ end }}
         
-        <div class="footer-text">
-            © {{ now.Format "2006" }} {{ .Site.Title }} ୨୧
+        <div class="footer-text" style="text-align: center; margin-top: 50px; font-size: 0.9rem; color: var(--dark-pink);">
+            ♡ 可愛い! ♡
         </div>
     </div>
 </body>

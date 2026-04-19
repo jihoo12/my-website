@@ -1,8 +1,20 @@
 {{ define "main" }}
-    <div class="status-tag">POST</div>
-    <h2 class="title">{{ .Title }}</h2>
-    <div class="code-label">Content</div>
-    <div class="code-snippet">
+<article class="post-container">
+    <div style="background: var(--dark-pink); color: white; display: inline-block; padding: 5px 15px; border-radius: 20px; font-size: 0.8rem; font-weight: bold; margin-bottom: 10px;">
+        Ultra Happy! ٩(◕‿◕)۶
+    </div>
+    
+    <h2 class="post-title">{{ .Title }}</h2>
+    
+    <div class="post-content">
         {{ .Content }}
     </div>
+
+    <div style="margin-top: 40px; border-top: 2px dotted var(--main-pink); padding-top: 20px;">
+        <span style="font-size: 0.9rem;">Tags: </span>
+        {{ range .Params.tags }}
+            <span style="background: var(--main-pink); padding: 3px 10px; border-radius: 15px; font-size: 0.8rem; margin-right: 5px;">#{{ . }}</span>
+        {{ end }}
+    </div>
+</article>
 {{ end }}
