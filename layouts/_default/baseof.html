@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
+    
+    {{ $style := resources.Get "css/main.css" | minify }}
+    <link rel="stylesheet" href="{{ $style.Permalink }}">
+</head>
+<body>
+    <div class="sakura-fall" style="left: 10%; animation-delay: 0s;">🌸</div>
+    <div class="sakura-fall" style="left: 30%; animation-delay: 2s;">🌸</div>
+    <div class="sakura-fall" style="left: 50%; animation-delay: 4s;">🩷</div>
+    <div class="sakura-fall" style="left: 80%; animation-delay: 1s;">🌸</div>
+    <div class="sakura-fall" style="left: 90%; animation-delay: 1s;">🩷</div>
+    <div class="sakura-fall" style="left: 20%; animation-delay: 3s;">🩷</div>
+    <div class="container">
+        {{ block "main" . }}{{ end }}
+        
+        <div class="footer-text">
+            © {{ now.Format "2006" }} {{ .Site.Title }} ୨୧
+        </div>
+    </div>
+</body>
+</html>

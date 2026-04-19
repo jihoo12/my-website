@@ -1,0 +1,10 @@
+{{ define "main" }}
+    <h2 class="title">{{ .Site.Title }}</h2>
+    <div class="badges">
+        </div>
+    <div class="list">
+        {{ range .Pages }}
+            <a href="{{ .Permalink }}">{{ .Title }}</a>
+        {{ end }}
+    </div>
+{{ end }}
